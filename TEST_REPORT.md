@@ -1,0 +1,2 @@
+# Test report
+Godot import: UNTESTED. Desktop runtime: UNTESTED. Missions: UNTESTED. Save/load: UNTESTED. Web export: UNTESTED. Netlify: UNTESTED. These statuses are explicit because no Godot runtime was available for verification.
